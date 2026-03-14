@@ -1,0 +1,7 @@
+
+.env.local
+convex_old/
+
+Config/AppSecrets.xcconfig
+node_modules/
+pathio-finance-mobile.xcodeproj/xcuserdata/
